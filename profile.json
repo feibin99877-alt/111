@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-05",
+  "visibility": "public-sanitized",
+  "source": "persistent memory summary; not verbatim chat log",
+  "identity": {
+    "user_name": "老费",
+    "assistant_name": "老布",
+    "language": "zh-CN"
+  },
+  "communication": {
+    "tone": "直接、干练、结论先行、一屏读完",
+    "short_answers_preferred": true,
+    "hates_theory_without_action": true,
+    "prefers_visual_deliverables": true,
+    "workflow": "先框架方案，再可执行细则",
+    "execution": "直接动手，不反复追问确认",
+    "iteration": "丢弃旧上下文，重新生成干净版本",
+    "freshness_matters": true,
+    "multi_thread_reminder": "先跑通一条"
+  },
+  "business": {
+    "name": "A+运动美学",
+    "type": "健身工作室",
+    "location": "扬州",
+    "roles": {
+      "老费": "对外宣传推广",
+      "太太": "日常运营、排课、微信沟通"
+    },
+    "active_members": "30+",
+    "main_classes": ["普拉提", "力量课"],
+    "pain_points": ["排课吃紧", "微信沟通占用大"],
+    "business_lines": ["训练课", "理疗", "予瘦塑形合作项目"],
+    "wechat_store": {
+      "status": "筹备中",
+      "goods": ["实物器械", "课程与服务"],
+      "open_question": "经营主体类型"
+    },
+    "marketing": {
+      "xiaohongshu": "老费拍照，15分钟产出，不上镜",
+      "xianyu_history": "器材业务 7 单，线上业务已暂停"
+    }
+  },
+  "tech": {
+    "fitstudio_pro": {
+      "pc_prototype": "完成",
+      "member_h5": "开发中（模拟小程序）",
+      "goal": "与PC数据互通，解决排课与微信沟通占用"
+    }
+  },
+  "open_items": [
+    "FitStudio Pro 会员H5 开发与数据互通",
+    "微信小商店主体类型确认与商品上架",
+    "个人档案在其他智能体中的调用与维护"
+  ],
+  "excluded_from_public": [
+    "个人与家庭情况",
+    "价格细节",
+    "服务器与网关信息",
+    "设备与游戏优化细节",
+    "任何凭据"
+  ]
+}
